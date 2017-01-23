@@ -1,10 +1,8 @@
-# Assignment 2
-
-## Part 1 - [Jump](https://github.com/NickBeukema/CIS367-Homework2/tree/part-1)
+## Part 1 - [Code](https://github.com/NickBeukema/CIS367-Homework2/tree/part-1) [Demo](https://nickbeukema.github.io/CIS367-Homework2/part-1/)
 
 1. Modify the program so it also shows two diagonals (the final graphics will show 4 lines)
 
-## Part 2 - [Jump](https://github.com/NickBeukema/CIS367-Homework2/tree/part-2)
+## Part 2 - [Jump](https://github.com/NickBeukema/CIS367-Homework2/tree/part-2) [Demo](https://nickbeukema.github.io/CIS367-Homework2/part-2/)
 
 1. Modify the program
 	* Change the triangle to a hexagon 
@@ -18,7 +16,7 @@
 	* (c) `gl.LINE_LOOP`
 		* The `LINE_LOOP` configuration does everything the above mode does (`LINE_STRIP`), except it connects the first point and last point, resulting in a shape with the given points, fully connected.
 
-## Part 3 - [Jump](https://github.com/NickBeukema/CIS367-Homework2/tree/part-3)
+## Part 3 - [Jump](https://github.com/NickBeukema/CIS367-Homework2/tree/part-3) [Demo](https://nickbeukema.github.io/CIS367-Homework2/part-3/)
 
 1. Modify the program so the graphics output looks like
 	* ![](http://www.cis.gvsu.edu/~dulimarh/CS367/WebGL-Tutorials/t3-colors/t3-quiz0.png)
